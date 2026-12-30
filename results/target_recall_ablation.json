@@ -1,0 +1,3350 @@
+{
+  "version": "PRA-Field 0.1",
+  "memory": false,
+  "optimizer": "gradient fitting",
+  "results": [
+    {
+      "game": ".pra_games/holdout-61.z8",
+      "score": 5,
+      "max_score": 5,
+      "won": true,
+      "steps": 12,
+      "error": null,
+      "field_coefficients": 31,
+      "field_updates": 116,
+      "visited_rooms": 4,
+      "mean_projection_loss_before": 0.379706178066531,
+      "mean_projection_loss_after": 0.09889561159919724,
+      "trace": [
+        {
+          "step": 1,
+          "action": "north",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 2,
+          "action": "north",
+          "score": 0,
+          "room": "livingroom"
+        },
+        {
+          "step": 3,
+          "action": "east",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 4,
+          "action": "examine cookbook",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 5,
+          "action": "open fridge",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 6,
+          "action": "open oven",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 7,
+          "action": "take white tuna",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 8,
+          "action": "take knife",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 9,
+          "action": "chop white tuna with knife",
+          "score": 2,
+          "room": "kitchen"
+        },
+        {
+          "step": 10,
+          "action": "cook white tuna with stove",
+          "score": 3,
+          "room": "kitchen"
+        },
+        {
+          "step": 11,
+          "action": "prepare meal",
+          "score": 4,
+          "room": "kitchen"
+        },
+        {
+          "step": 12,
+          "action": "eat meal",
+          "score": 5,
+          "room": "kitchen"
+        }
+      ],
+      "plans": [
+        {
+          "at_step": 0,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 1,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            1
+          ],
+          "end": [
+            0,
+            2
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 2,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            2
+          ],
+          "end": [
+            1,
+            2
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        }
+      ],
+      "field": [
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "beliefs": {
+            "seen": 0.968,
+            "room:bedroom": 0.968,
+            "exit:north": 0.977,
+            "exit:east": 0.032,
+            "exit:south": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            1
+          ],
+          "beliefs": {
+            "exit:south": 0.977,
+            "seen": 0.968,
+            "room:corridor": 0.968,
+            "exit:north": 0.977,
+            "exit:east": 0.968,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            2
+          ],
+          "beliefs": {
+            "exit:south": 0.977,
+            "seen": 0.968,
+            "room:livingroom": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.977,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            1
+          ],
+          "beliefs": {}
+        },
+        {
+          "xy": [
+            1,
+            2
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.98,
+            "room:kitchen": 0.98,
+            "exit:north": 0.02,
+            "exit:east": 0.98,
+            "closed:east": 0.98,
+            "exit:south": 0.02,
+            "entity:white tuna": 0.02,
+            "entity:knife": 0.02,
+            "entity:stove": 0.979
+          }
+        },
+        {
+          "xy": [
+            2,
+            2
+          ],
+          "beliefs": {}
+        }
+      ]
+    },
+    {
+      "game": ".pra_games/holdout-62.z8",
+      "score": 1,
+      "max_score": 8,
+      "won": false,
+      "steps": 22,
+      "error": "no target or unexplored frontier for entity:green apple",
+      "field_coefficients": 68,
+      "field_updates": 220,
+      "visited_rooms": 9,
+      "mean_projection_loss_before": 0.3639774898465313,
+      "mean_projection_loss_after": 0.09897696365817321,
+      "trace": [
+        {
+          "step": 1,
+          "action": "examine cookbook",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 2,
+          "action": "open fridge",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 3,
+          "action": "open oven",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 4,
+          "action": "open frosted-glass door",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 5,
+          "action": "north",
+          "score": 0,
+          "room": "pantry"
+        },
+        {
+          "step": 6,
+          "action": "south",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 7,
+          "action": "east",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 8,
+          "action": "north",
+          "score": 0,
+          "room": "bathroom"
+        },
+        {
+          "step": 9,
+          "action": "south",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 10,
+          "action": "open patio door",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 11,
+          "action": "east",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 12,
+          "action": "open bbq",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 13,
+          "action": "open wooden door",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 14,
+          "action": "east",
+          "score": 0,
+          "room": "shed"
+        },
+        {
+          "step": 15,
+          "action": "open toolbox",
+          "score": 0,
+          "room": "shed"
+        },
+        {
+          "step": 16,
+          "action": "west",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 17,
+          "action": "south",
+          "score": 0,
+          "room": "garden"
+        },
+        {
+          "step": 18,
+          "action": "take banana",
+          "score": 1,
+          "room": "garden"
+        },
+        {
+          "step": 19,
+          "action": "north",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 20,
+          "action": "west",
+          "score": 1,
+          "room": "corridor"
+        },
+        {
+          "step": 21,
+          "action": "south",
+          "score": 1,
+          "room": "bedroom"
+        },
+        {
+          "step": 22,
+          "action": "west",
+          "score": 1,
+          "room": "livingroom"
+        }
+      ],
+      "plans": [
+        {
+          "at_step": 3,
+          "goal_channel": "entity:banana",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 5,
+          "goal_channel": "entity:banana",
+          "start": [
+            0,
+            1
+          ],
+          "end": [
+            1,
+            0
+          ],
+          "path": [
+            "south",
+            "east"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 6,
+          "goal_channel": "entity:banana",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            1,
+            0
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 7,
+          "goal_channel": "entity:banana",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 8,
+          "goal_channel": "entity:banana",
+          "start": [
+            1,
+            1
+          ],
+          "end": [
+            2,
+            0
+          ],
+          "path": [
+            "south",
+            "east"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 9,
+          "goal_channel": "entity:banana",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            2,
+            0
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 12,
+          "goal_channel": "entity:banana",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            3,
+            0
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 15,
+          "goal_channel": "entity:banana",
+          "start": [
+            3,
+            0
+          ],
+          "end": [
+            2,
+            -1
+          ],
+          "path": [
+            "west",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 16,
+          "goal_channel": "entity:banana",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            -1
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 18,
+          "goal_channel": "entity:green apple",
+          "start": [
+            2,
+            -1
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "north",
+            "west",
+            "south"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 19,
+          "goal_channel": "entity:green apple",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "west",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 20,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 21,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "west"
+          ],
+          "value": 0.44499999999999995
+        }
+      ],
+      "field": [
+        {
+          "xy": [
+            0,
+            -1
+          ],
+          "beliefs": {
+            "exit:east": 0.977,
+            "seen": 0.968,
+            "room:livingroom": 0.968,
+            "exit:north": 0.968,
+            "exit:south": 0.032,
+            "exit:west": 0.032,
+            "entity:banana": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "beliefs": {
+            "seen": 0.98,
+            "room:kitchen": 0.98,
+            "exit:north": 0.98,
+            "closed:north": 0.024,
+            "exit:east": 0.98,
+            "exit:south": 0.98,
+            "exit:west": 0.02,
+            "entity:green apple": 0.968
+          }
+        },
+        {
+          "xy": [
+            0,
+            1
+          ],
+          "beliefs": {
+            "exit:south": 0.979,
+            "seen": 0.968,
+            "room:pantry": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "closed:south": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            -1
+          ],
+          "beliefs": {
+            "exit:north": 0.977,
+            "seen": 0.968,
+            "room:bedroom": 0.968,
+            "exit:east": 0.032,
+            "exit:south": 0.032,
+            "exit:west": 0.977,
+            "entity:banana": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            0
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.98,
+            "room:corridor": 0.98,
+            "exit:north": 0.98,
+            "exit:east": 0.98,
+            "closed:east": 0.024,
+            "exit:south": 0.98,
+            "entity:banana": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            1
+          ],
+          "beliefs": {
+            "exit:south": 0.979,
+            "seen": 0.968,
+            "room:bathroom": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            2,
+            -1
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.977,
+            "room:garden": 0.977,
+            "exit:east": 0.023,
+            "exit:south": 0.023,
+            "exit:west": 0.023,
+            "entity:banana": 0.024
+          }
+        },
+        {
+          "xy": [
+            2,
+            0
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.98,
+            "room:backyard": 0.98,
+            "exit:north": 0.02,
+            "exit:east": 0.98,
+            "closed:east": 0.021,
+            "exit:south": 0.98,
+            "closed:west": 0.02,
+            "entity:banana": 0.032
+          }
+        },
+        {
+          "xy": [
+            3,
+            0
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.977,
+            "room:shed": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.023,
+            "exit:south": 0.023,
+            "closed:west": 0.023
+          }
+        }
+      ]
+    },
+    {
+      "game": ".pra_games/holdout-63.z8",
+      "score": 1,
+      "max_score": 8,
+      "won": false,
+      "steps": 28,
+      "error": "no target or unexplored frontier for entity:lettuce",
+      "field_coefficients": 92,
+      "field_updates": 284,
+      "visited_rooms": 12,
+      "mean_projection_loss_before": 0.39012156505326057,
+      "mean_projection_loss_after": 0.09902668302877331,
+      "trace": [
+        {
+          "step": 1,
+          "action": "open sliding door",
+          "score": 0,
+          "room": "supermarket"
+        },
+        {
+          "step": 2,
+          "action": "south",
+          "score": 0,
+          "room": "street"
+        },
+        {
+          "step": 3,
+          "action": "east",
+          "score": 0,
+          "room": "driveway"
+        },
+        {
+          "step": 4,
+          "action": "open fiberglass door",
+          "score": 0,
+          "room": "driveway"
+        },
+        {
+          "step": 5,
+          "action": "north",
+          "score": 0,
+          "room": "livingroom"
+        },
+        {
+          "step": 6,
+          "action": "north",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 7,
+          "action": "north",
+          "score": 0,
+          "room": "bathroom"
+        },
+        {
+          "step": 8,
+          "action": "south",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 9,
+          "action": "open screen door",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 10,
+          "action": "east",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 11,
+          "action": "open barn door",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 12,
+          "action": "north",
+          "score": 0,
+          "room": "shed"
+        },
+        {
+          "step": 13,
+          "action": "south",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 14,
+          "action": "east",
+          "score": 0,
+          "room": "garden"
+        },
+        {
+          "step": 15,
+          "action": "west",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 16,
+          "action": "open patio door",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 17,
+          "action": "south",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 18,
+          "action": "examine cookbook",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 19,
+          "action": "open fridge",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 20,
+          "action": "open oven",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 21,
+          "action": "take block of cheese",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 22,
+          "action": "open plain door",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 23,
+          "action": "east",
+          "score": 1,
+          "room": "pantry"
+        },
+        {
+          "step": 24,
+          "action": "west",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 25,
+          "action": "north",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 26,
+          "action": "open bbq",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 27,
+          "action": "west",
+          "score": 1,
+          "room": "corridor"
+        },
+        {
+          "step": 28,
+          "action": "west",
+          "score": 1,
+          "room": "bedroom"
+        }
+      ],
+      "plans": [
+        {
+          "at_step": 0,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 2,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            -1
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 3,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            1,
+            0
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 5,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 6,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            1
+          ],
+          "end": [
+            1,
+            2
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 7,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            2
+          ],
+          "end": [
+            2,
+            1
+          ],
+          "path": [
+            "south",
+            "east"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 8,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            1
+          ],
+          "end": [
+            2,
+            1
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 10,
+          "goal_channel": "room:kitchen",
+          "start": [
+            2,
+            1
+          ],
+          "end": [
+            2,
+            2
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 12,
+          "goal_channel": "room:kitchen",
+          "start": [
+            2,
+            2
+          ],
+          "end": [
+            3,
+            1
+          ],
+          "path": [
+            "south",
+            "east"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 13,
+          "goal_channel": "room:kitchen",
+          "start": [
+            2,
+            1
+          ],
+          "end": [
+            3,
+            1
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 14,
+          "goal_channel": "room:kitchen",
+          "start": [
+            3,
+            1
+          ],
+          "end": [
+            2,
+            0
+          ],
+          "path": [
+            "west",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 15,
+          "goal_channel": "room:kitchen",
+          "start": [
+            2,
+            1
+          ],
+          "end": [
+            2,
+            0
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 21,
+          "goal_channel": "entity:lettuce",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            3,
+            0
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 23,
+          "goal_channel": "entity:lettuce",
+          "start": [
+            3,
+            0
+          ],
+          "end": [
+            0,
+            1
+          ],
+          "path": [
+            "west",
+            "north",
+            "west",
+            "west"
+          ],
+          "value": 0.33999999999999986
+        },
+        {
+          "at_step": 24,
+          "goal_channel": "entity:lettuce",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            0,
+            1
+          ],
+          "path": [
+            "north",
+            "west",
+            "west"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 26,
+          "goal_channel": "entity:lettuce",
+          "start": [
+            2,
+            1
+          ],
+          "end": [
+            0,
+            1
+          ],
+          "path": [
+            "west",
+            "west"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 27,
+          "goal_channel": "entity:lettuce",
+          "start": [
+            1,
+            1
+          ],
+          "end": [
+            0,
+            1
+          ],
+          "path": [
+            "west"
+          ],
+          "value": 0.44499999999999995
+        }
+      ],
+      "field": [
+        {
+          "xy": [
+            0,
+            -1
+          ],
+          "beliefs": {
+            "exit:north": 0.977,
+            "seen": 0.968,
+            "room:street": 0.968,
+            "closed:north": 0.032,
+            "exit:east": 0.977,
+            "exit:south": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "beliefs": {
+            "seen": 0.977,
+            "room:supermarket": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.023,
+            "exit:south": 0.979,
+            "closed:south": 0.033,
+            "exit:west": 0.023
+          }
+        },
+        {
+          "xy": [
+            0,
+            1
+          ],
+          "beliefs": {
+            "exit:east": 0.977,
+            "seen": 0.968,
+            "room:bedroom": 0.968,
+            "exit:north": 0.032,
+            "exit:south": 0.032,
+            "exit:west": 0.032,
+            "entity:block of cheese": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            -1
+          ],
+          "beliefs": {
+            "exit:west": 0.979,
+            "seen": 0.977,
+            "room:driveway": 0.977,
+            "exit:north": 0.979,
+            "closed:north": 0.033,
+            "exit:east": 0.023,
+            "exit:south": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            0
+          ],
+          "beliefs": {
+            "exit:south": 0.977,
+            "seen": 0.968,
+            "room:livingroom": 0.968,
+            "exit:north": 0.977,
+            "exit:east": 0.968,
+            "closed:south": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            1
+          ],
+          "beliefs": {
+            "exit:south": 0.98,
+            "seen": 0.98,
+            "room:corridor": 0.98,
+            "exit:north": 0.98,
+            "exit:east": 0.98,
+            "closed:east": 0.024,
+            "exit:west": 0.98,
+            "entity:block of cheese": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            2
+          ],
+          "beliefs": {
+            "exit:south": 0.979,
+            "seen": 0.968,
+            "room:bathroom": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            2,
+            0
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.98,
+            "room:kitchen": 0.98,
+            "closed:north": 0.02,
+            "exit:east": 0.98,
+            "closed:east": 0.024,
+            "exit:south": 0.02,
+            "exit:west": 0.98,
+            "entity:block of cheese": 0.02
+          }
+        },
+        {
+          "xy": [
+            2,
+            1
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.98,
+            "room:backyard": 0.98,
+            "exit:north": 0.98,
+            "closed:north": 0.02,
+            "exit:east": 0.98,
+            "exit:south": 0.98,
+            "closed:south": 0.021,
+            "closed:west": 0.02,
+            "entity:block of cheese": 0.023
+          }
+        },
+        {
+          "xy": [
+            2,
+            2
+          ],
+          "beliefs": {
+            "exit:south": 0.979,
+            "seen": 0.968,
+            "room:shed": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "closed:south": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            3,
+            0
+          ],
+          "beliefs": {
+            "exit:west": 0.979,
+            "seen": 0.968,
+            "room:pantry": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "exit:south": 0.032,
+            "closed:west": 0.032,
+            "entity:block of cheese": 0.032
+          }
+        },
+        {
+          "xy": [
+            3,
+            1
+          ],
+          "beliefs": {
+            "exit:west": 0.979,
+            "seen": 0.968,
+            "room:garden": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "exit:south": 0.032,
+            "entity:lettuce": 0.968
+          }
+        }
+      ]
+    },
+    {
+      "game": ".pra_games/holdout-64.z8",
+      "score": 2,
+      "max_score": 11,
+      "won": false,
+      "steps": 23,
+      "error": "no target or unexplored frontier for entity:red potato",
+      "field_coefficients": 77,
+      "field_updates": 264,
+      "visited_rooms": 9,
+      "mean_projection_loss_before": 0.3670579013424095,
+      "mean_projection_loss_after": 0.09895307503687922,
+      "trace": [
+        {
+          "step": 1,
+          "action": "open frosted-glass door",
+          "score": 0,
+          "room": "pantry"
+        },
+        {
+          "step": 2,
+          "action": "east",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 3,
+          "action": "examine cookbook",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 4,
+          "action": "open fridge",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 5,
+          "action": "open oven",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 6,
+          "action": "open patio door",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 7,
+          "action": "east",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 8,
+          "action": "open bbq",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 9,
+          "action": "north",
+          "score": 0,
+          "room": "garden"
+        },
+        {
+          "step": 10,
+          "action": "take banana",
+          "score": 1,
+          "room": "garden"
+        },
+        {
+          "step": 11,
+          "action": "south",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 12,
+          "action": "open wooden door",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 13,
+          "action": "south",
+          "score": 1,
+          "room": "shed"
+        },
+        {
+          "step": 14,
+          "action": "open toolbox",
+          "score": 1,
+          "room": "shed"
+        },
+        {
+          "step": 15,
+          "action": "north",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 16,
+          "action": "west",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 17,
+          "action": "take red bell pepper",
+          "score": 2,
+          "room": "kitchen"
+        },
+        {
+          "step": 18,
+          "action": "south",
+          "score": 2,
+          "room": "corridor"
+        },
+        {
+          "step": 19,
+          "action": "south",
+          "score": 2,
+          "room": "livingroom"
+        },
+        {
+          "step": 20,
+          "action": "west",
+          "score": 2,
+          "room": "bedroom"
+        },
+        {
+          "step": 21,
+          "action": "east",
+          "score": 2,
+          "room": "livingroom"
+        },
+        {
+          "step": 22,
+          "action": "north",
+          "score": 2,
+          "room": "corridor"
+        },
+        {
+          "step": 23,
+          "action": "west",
+          "score": 2,
+          "room": "bathroom"
+        }
+      ],
+      "plans": [
+        {
+          "at_step": 0,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            1,
+            0
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 5,
+          "goal_channel": "entity:banana",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            2,
+            0
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 8,
+          "goal_channel": "entity:banana",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 10,
+          "goal_channel": "entity:red bell pepper",
+          "start": [
+            2,
+            1
+          ],
+          "end": [
+            2,
+            -1
+          ],
+          "path": [
+            "south",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 11,
+          "goal_channel": "entity:red bell pepper",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            -1
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 14,
+          "goal_channel": "entity:red bell pepper",
+          "start": [
+            2,
+            -1
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "north",
+            "west",
+            "south"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 15,
+          "goal_channel": "entity:red bell pepper",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "west",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 17,
+          "goal_channel": "entity:red potato",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 18,
+          "goal_channel": "entity:red potato",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            1,
+            -2
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 19,
+          "goal_channel": "entity:red potato",
+          "start": [
+            1,
+            -2
+          ],
+          "end": [
+            0,
+            -2
+          ],
+          "path": [
+            "west"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 20,
+          "goal_channel": "entity:red potato",
+          "start": [
+            0,
+            -2
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "east",
+            "north",
+            "west"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 21,
+          "goal_channel": "entity:red potato",
+          "start": [
+            1,
+            -2
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "north",
+            "west"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 22,
+          "goal_channel": "entity:red potato",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "west"
+          ],
+          "value": 0.44499999999999995
+        }
+      ],
+      "field": [
+        {
+          "xy": [
+            0,
+            -2
+          ],
+          "beliefs": {
+            "exit:east": 0.979,
+            "seen": 0.968,
+            "room:bedroom": 0.968,
+            "exit:north": 0.032,
+            "exit:south": 0.032,
+            "exit:west": 0.032,
+            "entity:banana": 0.032,
+            "entity:red bell pepper": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            -1
+          ],
+          "beliefs": {
+            "exit:east": 0.977,
+            "seen": 0.968,
+            "room:bathroom": 0.968,
+            "exit:north": 0.032,
+            "exit:south": 0.032,
+            "exit:west": 0.032,
+            "entity:banana": 0.032,
+            "entity:red bell pepper": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "beliefs": {
+            "seen": 0.977,
+            "room:pantry": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.979,
+            "closed:east": 0.033,
+            "exit:south": 0.023,
+            "exit:west": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            -2
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.977,
+            "room:livingroom": 0.977,
+            "exit:east": 0.023,
+            "exit:south": 0.023,
+            "exit:west": 0.98,
+            "entity:banana": 0.023,
+            "entity:red bell pepper": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            -1
+          ],
+          "beliefs": {
+            "exit:north": 0.979,
+            "seen": 0.977,
+            "room:corridor": 0.977,
+            "exit:east": 0.023,
+            "exit:south": 0.98,
+            "exit:west": 0.979,
+            "entity:banana": 0.023,
+            "entity:red bell pepper": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            0
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.98,
+            "room:kitchen": 0.98,
+            "exit:north": 0.02,
+            "exit:east": 0.98,
+            "closed:east": 0.021,
+            "exit:south": 0.98,
+            "closed:west": 0.02,
+            "entity:red bell pepper": 0.024,
+            "entity:banana": 0.023
+          }
+        },
+        {
+          "xy": [
+            2,
+            -1
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.977,
+            "room:shed": 0.977,
+            "closed:north": 0.023,
+            "exit:east": 0.023,
+            "exit:south": 0.023,
+            "exit:west": 0.023,
+            "entity:banana": 0.023
+          }
+        },
+        {
+          "xy": [
+            2,
+            0
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.98,
+            "room:backyard": 0.98,
+            "exit:north": 0.98,
+            "exit:east": 0.02,
+            "exit:south": 0.98,
+            "closed:south": 0.024,
+            "closed:west": 0.02,
+            "entity:banana": 0.021
+          }
+        },
+        {
+          "xy": [
+            2,
+            1
+          ],
+          "beliefs": {
+            "exit:south": 0.98,
+            "seen": 0.977,
+            "room:garden": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.023,
+            "exit:west": 0.023,
+            "entity:banana": 0.024,
+            "entity:red potato": 0.968
+          }
+        }
+      ]
+    },
+    {
+      "game": ".pra_games/holdout-65.z8",
+      "score": 8,
+      "max_score": 11,
+      "won": false,
+      "steps": 37,
+      "error": "no target or unexplored frontier for entity:bbq",
+      "field_coefficients": 101,
+      "field_updates": 440,
+      "visited_rooms": 12,
+      "mean_projection_loss_before": 0.3228786653222735,
+      "mean_projection_loss_after": 0.09876880221848548,
+      "trace": [
+        {
+          "step": 1,
+          "action": "north",
+          "score": 0,
+          "room": "bathroom"
+        },
+        {
+          "step": 2,
+          "action": "south",
+          "score": 0,
+          "room": "corridor"
+        },
+        {
+          "step": 3,
+          "action": "south",
+          "score": 0,
+          "room": "bedroom"
+        },
+        {
+          "step": 4,
+          "action": "east",
+          "score": 0,
+          "room": "livingroom"
+        },
+        {
+          "step": 5,
+          "action": "open fiberglass door",
+          "score": 0,
+          "room": "livingroom"
+        },
+        {
+          "step": 6,
+          "action": "north",
+          "score": 0,
+          "room": "driveway"
+        },
+        {
+          "step": 7,
+          "action": "north",
+          "score": 0,
+          "room": "street"
+        },
+        {
+          "step": 8,
+          "action": "open commercial glass door",
+          "score": 0,
+          "room": "street"
+        },
+        {
+          "step": 9,
+          "action": "north",
+          "score": 0,
+          "room": "supermarket"
+        },
+        {
+          "step": 10,
+          "action": "south",
+          "score": 0,
+          "room": "street"
+        },
+        {
+          "step": 11,
+          "action": "south",
+          "score": 0,
+          "room": "driveway"
+        },
+        {
+          "step": 12,
+          "action": "south",
+          "score": 0,
+          "room": "livingroom"
+        },
+        {
+          "step": 13,
+          "action": "south",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 14,
+          "action": "examine cookbook",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 15,
+          "action": "open fridge",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 16,
+          "action": "open oven",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 17,
+          "action": "open sliding patio door",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 18,
+          "action": "east",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 19,
+          "action": "open bbq",
+          "score": 0,
+          "room": "backyard"
+        },
+        {
+          "step": 20,
+          "action": "north",
+          "score": 0,
+          "room": "garden"
+        },
+        {
+          "step": 21,
+          "action": "take red apple",
+          "score": 1,
+          "room": "garden"
+        },
+        {
+          "step": 22,
+          "action": "south",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 23,
+          "action": "open wooden door",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 24,
+          "action": "east",
+          "score": 1,
+          "room": "shed"
+        },
+        {
+          "step": 25,
+          "action": "open toolbox",
+          "score": 1,
+          "room": "shed"
+        },
+        {
+          "step": 26,
+          "action": "west",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 27,
+          "action": "west",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 28,
+          "action": "take red onion",
+          "score": 2,
+          "room": "kitchen"
+        },
+        {
+          "step": 29,
+          "action": "take red tuna",
+          "score": 3,
+          "room": "kitchen"
+        },
+        {
+          "step": 30,
+          "action": "take knife",
+          "score": 3,
+          "room": "kitchen"
+        },
+        {
+          "step": 31,
+          "action": "chop red apple with knife",
+          "score": 4,
+          "room": "kitchen"
+        },
+        {
+          "step": 32,
+          "action": "cook red apple with oven",
+          "score": 5,
+          "room": "kitchen"
+        },
+        {
+          "step": 33,
+          "action": "chop red onion with knife",
+          "score": 6,
+          "room": "kitchen"
+        },
+        {
+          "step": 34,
+          "action": "cook red onion with oven",
+          "score": 7,
+          "room": "kitchen"
+        },
+        {
+          "step": 35,
+          "action": "slice red tuna with knife",
+          "score": 8,
+          "room": "kitchen"
+        },
+        {
+          "step": 36,
+          "action": "open frosted-glass door",
+          "score": 8,
+          "room": "kitchen"
+        },
+        {
+          "step": 37,
+          "action": "west",
+          "score": 8,
+          "room": "pantry"
+        }
+      ],
+      "plans": [
+        {
+          "at_step": 0,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 1,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            1
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "south",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 2,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 3,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            -1
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 4,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            1,
+            0
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 6,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 7,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            1
+          ],
+          "end": [
+            1,
+            2
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 9,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            2
+          ],
+          "end": [
+            1,
+            -2
+          ],
+          "path": [
+            "south",
+            "south",
+            "south",
+            "south"
+          ],
+          "value": 0.33999999999999986
+        },
+        {
+          "at_step": 10,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            1
+          ],
+          "end": [
+            1,
+            -2
+          ],
+          "path": [
+            "south",
+            "south",
+            "south"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 11,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            -2
+          ],
+          "path": [
+            "south",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 12,
+          "goal_channel": "room:kitchen",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            1,
+            -2
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 16,
+          "goal_channel": "entity:red apple",
+          "start": [
+            1,
+            -2
+          ],
+          "end": [
+            2,
+            -2
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 19,
+          "goal_channel": "entity:red apple",
+          "start": [
+            2,
+            -2
+          ],
+          "end": [
+            2,
+            -1
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 21,
+          "goal_channel": "entity:red onion",
+          "start": [
+            2,
+            -1
+          ],
+          "end": [
+            3,
+            -2
+          ],
+          "path": [
+            "south",
+            "east"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 22,
+          "goal_channel": "entity:red onion",
+          "start": [
+            2,
+            -2
+          ],
+          "end": [
+            3,
+            -2
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 25,
+          "goal_channel": "entity:red onion",
+          "start": [
+            3,
+            -2
+          ],
+          "end": [
+            0,
+            -2
+          ],
+          "path": [
+            "west",
+            "west",
+            "west"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 26,
+          "goal_channel": "entity:red onion",
+          "start": [
+            2,
+            -2
+          ],
+          "end": [
+            0,
+            -2
+          ],
+          "path": [
+            "west",
+            "west"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 35,
+          "goal_channel": "entity:bbq",
+          "start": [
+            1,
+            -2
+          ],
+          "end": [
+            0,
+            -2
+          ],
+          "path": [
+            "west"
+          ],
+          "value": 0.44499999999999995
+        }
+      ],
+      "field": [
+        {
+          "xy": [
+            0,
+            -2
+          ],
+          "beliefs": {
+            "exit:east": 0.977,
+            "seen": 0.968,
+            "room:pantry": 0.968,
+            "exit:north": 0.032,
+            "closed:east": 0.032,
+            "exit:south": 0.032,
+            "exit:west": 0.032,
+            "entity:red tuna": 0.032,
+            "entity:knife": 0.032,
+            "entity:red onion": 0.032,
+            "entity:red apple": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            -1
+          ],
+          "beliefs": {
+            "exit:north": 0.977,
+            "seen": 0.968,
+            "room:bedroom": 0.968,
+            "exit:east": 0.977,
+            "exit:south": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "beliefs": {
+            "seen": 0.977,
+            "room:corridor": 0.977,
+            "exit:north": 0.98,
+            "exit:east": 0.023,
+            "exit:south": 0.979,
+            "exit:west": 0.023
+          }
+        },
+        {
+          "xy": [
+            0,
+            1
+          ],
+          "beliefs": {
+            "exit:south": 0.979,
+            "seen": 0.968,
+            "room:bathroom": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            1,
+            -2
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.98,
+            "room:kitchen": 0.98,
+            "exit:east": 0.98,
+            "closed:east": 0.02,
+            "exit:south": 0.02,
+            "exit:west": 0.98,
+            "closed:west": 0.034,
+            "entity:red onion": 0.02,
+            "entity:red apple": 0.02,
+            "entity:red tuna": 0.02,
+            "entity:knife": 0.02,
+            "entity:oven": 0.98
+          }
+        },
+        {
+          "xy": [
+            1,
+            -1
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.979,
+            "room:livingroom": 0.979,
+            "exit:north": 0.98,
+            "closed:north": 0.024,
+            "exit:east": 0.021,
+            "exit:south": 0.98
+          }
+        },
+        {
+          "xy": [
+            1,
+            0
+          ],
+          "beliefs": {
+            "exit:south": 0.98,
+            "seen": 0.977,
+            "room:driveway": 0.977,
+            "exit:north": 0.98,
+            "exit:east": 0.023,
+            "closed:south": 0.023,
+            "exit:west": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            1
+          ],
+          "beliefs": {
+            "exit:south": 0.98,
+            "seen": 0.979,
+            "room:street": 0.979,
+            "exit:north": 0.98,
+            "closed:north": 0.024,
+            "exit:east": 0.021,
+            "exit:west": 0.021
+          }
+        },
+        {
+          "xy": [
+            1,
+            2
+          ],
+          "beliefs": {
+            "exit:south": 0.979,
+            "seen": 0.968,
+            "room:supermarket": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "closed:south": 0.032,
+            "exit:west": 0.032
+          }
+        },
+        {
+          "xy": [
+            2,
+            -2
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.98,
+            "room:backyard": 0.98,
+            "exit:north": 0.98,
+            "exit:east": 0.98,
+            "closed:east": 0.024,
+            "exit:south": 0.02,
+            "closed:west": 0.02,
+            "entity:red apple": 0.021,
+            "entity:bbq": 0.968
+          }
+        },
+        {
+          "xy": [
+            2,
+            -1
+          ],
+          "beliefs": {
+            "exit:south": 0.98,
+            "seen": 0.977,
+            "room:garden": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.023,
+            "exit:west": 0.023,
+            "entity:red apple": 0.024
+          }
+        },
+        {
+          "xy": [
+            3,
+            -2
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.977,
+            "room:shed": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.023,
+            "exit:south": 0.023,
+            "closed:west": 0.023,
+            "entity:red apple": 0.023
+          }
+        }
+      ]
+    },
+    {
+      "game": ".pra_games/holdout-66.z8",
+      "score": 3,
+      "max_score": 11,
+      "won": false,
+      "steps": 32,
+      "error": "no target or unexplored frontier for entity:knife",
+      "field_coefficients": 104,
+      "field_updates": 387,
+      "visited_rooms": 12,
+      "mean_projection_loss_before": 0.3382778609453216,
+      "mean_projection_loss_after": 0.0988739504466677,
+      "trace": [
+        {
+          "step": 1,
+          "action": "open plain door",
+          "score": 0,
+          "room": "pantry"
+        },
+        {
+          "step": 2,
+          "action": "south",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 3,
+          "action": "examine cookbook",
+          "score": 0,
+          "room": "kitchen"
+        },
+        {
+          "step": 4,
+          "action": "take banana",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 5,
+          "action": "open fridge",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 6,
+          "action": "open oven",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 7,
+          "action": "east",
+          "score": 1,
+          "room": "corridor"
+        },
+        {
+          "step": 8,
+          "action": "north",
+          "score": 1,
+          "room": "bathroom"
+        },
+        {
+          "step": 9,
+          "action": "south",
+          "score": 1,
+          "room": "corridor"
+        },
+        {
+          "step": 10,
+          "action": "west",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 11,
+          "action": "south",
+          "score": 1,
+          "room": "livingroom"
+        },
+        {
+          "step": 12,
+          "action": "open front door",
+          "score": 1,
+          "room": "livingroom"
+        },
+        {
+          "step": 13,
+          "action": "east",
+          "score": 1,
+          "room": "driveway"
+        },
+        {
+          "step": 14,
+          "action": "south",
+          "score": 1,
+          "room": "street"
+        },
+        {
+          "step": 15,
+          "action": "open commercial glass door",
+          "score": 1,
+          "room": "street"
+        },
+        {
+          "step": 16,
+          "action": "east",
+          "score": 1,
+          "room": "supermarket"
+        },
+        {
+          "step": 17,
+          "action": "west",
+          "score": 1,
+          "room": "street"
+        },
+        {
+          "step": 18,
+          "action": "north",
+          "score": 1,
+          "room": "driveway"
+        },
+        {
+          "step": 19,
+          "action": "west",
+          "score": 1,
+          "room": "livingroom"
+        },
+        {
+          "step": 20,
+          "action": "south",
+          "score": 1,
+          "room": "bedroom"
+        },
+        {
+          "step": 21,
+          "action": "north",
+          "score": 1,
+          "room": "livingroom"
+        },
+        {
+          "step": 22,
+          "action": "north",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 23,
+          "action": "open patio door",
+          "score": 1,
+          "room": "kitchen"
+        },
+        {
+          "step": 24,
+          "action": "west",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 25,
+          "action": "open bbq",
+          "score": 1,
+          "room": "backyard"
+        },
+        {
+          "step": 26,
+          "action": "north",
+          "score": 1,
+          "room": "garden"
+        },
+        {
+          "step": 27,
+          "action": "take green apple",
+          "score": 2,
+          "room": "garden"
+        },
+        {
+          "step": 28,
+          "action": "take white onion",
+          "score": 3,
+          "room": "garden"
+        },
+        {
+          "step": 29,
+          "action": "south",
+          "score": 3,
+          "room": "backyard"
+        },
+        {
+          "step": 30,
+          "action": "open barn door",
+          "score": 3,
+          "room": "backyard"
+        },
+        {
+          "step": 31,
+          "action": "south",
+          "score": 3,
+          "room": "shed"
+        },
+        {
+          "step": 32,
+          "action": "open toolbox",
+          "score": 3,
+          "room": "shed"
+        }
+      ],
+      "plans": [
+        {
+          "at_step": 0,
+          "goal_channel": "room:kitchen",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            -1
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 6,
+          "goal_channel": "entity:green apple",
+          "start": [
+            0,
+            -1
+          ],
+          "end": [
+            1,
+            -1
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 7,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            1,
+            0
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 8,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            0,
+            -2
+          ],
+          "path": [
+            "south",
+            "west",
+            "south"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 9,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            -1
+          ],
+          "end": [
+            0,
+            -2
+          ],
+          "path": [
+            "west",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 10,
+          "goal_channel": "entity:green apple",
+          "start": [
+            0,
+            -1
+          ],
+          "end": [
+            0,
+            -2
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 11,
+          "goal_channel": "entity:green apple",
+          "start": [
+            0,
+            -2
+          ],
+          "end": [
+            1,
+            -2
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 13,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            -2
+          ],
+          "end": [
+            1,
+            -3
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 14,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            -3
+          ],
+          "end": [
+            2,
+            -3
+          ],
+          "path": [
+            "east"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 16,
+          "goal_channel": "entity:green apple",
+          "start": [
+            2,
+            -3
+          ],
+          "end": [
+            0,
+            -3
+          ],
+          "path": [
+            "west",
+            "north",
+            "west",
+            "south"
+          ],
+          "value": 0.33999999999999986
+        },
+        {
+          "at_step": 17,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            -3
+          ],
+          "end": [
+            0,
+            -3
+          ],
+          "path": [
+            "north",
+            "west",
+            "south"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 18,
+          "goal_channel": "entity:green apple",
+          "start": [
+            1,
+            -2
+          ],
+          "end": [
+            0,
+            -3
+          ],
+          "path": [
+            "west",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 19,
+          "goal_channel": "entity:green apple",
+          "start": [
+            0,
+            -2
+          ],
+          "end": [
+            0,
+            -3
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 20,
+          "goal_channel": "entity:green apple",
+          "start": [
+            0,
+            -3
+          ],
+          "end": [
+            -1,
+            -1
+          ],
+          "path": [
+            "north",
+            "north",
+            "west"
+          ],
+          "value": 0.3749999999999999
+        },
+        {
+          "at_step": 21,
+          "goal_channel": "entity:green apple",
+          "start": [
+            0,
+            -2
+          ],
+          "end": [
+            -1,
+            -1
+          ],
+          "path": [
+            "north",
+            "west"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 22,
+          "goal_channel": "entity:green apple",
+          "start": [
+            0,
+            -1
+          ],
+          "end": [
+            -1,
+            -1
+          ],
+          "path": [
+            "west"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 25,
+          "goal_channel": "entity:green apple",
+          "start": [
+            -1,
+            -1
+          ],
+          "end": [
+            -1,
+            0
+          ],
+          "path": [
+            "north"
+          ],
+          "value": 0.44499999999999995
+        },
+        {
+          "at_step": 28,
+          "goal_channel": "entity:knife",
+          "start": [
+            -1,
+            0
+          ],
+          "end": [
+            -1,
+            -2
+          ],
+          "path": [
+            "south",
+            "south"
+          ],
+          "value": 0.4099999999999999
+        },
+        {
+          "at_step": 29,
+          "goal_channel": "entity:knife",
+          "start": [
+            -1,
+            -1
+          ],
+          "end": [
+            -1,
+            -2
+          ],
+          "path": [
+            "south"
+          ],
+          "value": 0.44499999999999995
+        }
+      ],
+      "field": [
+        {
+          "xy": [
+            -1,
+            -2
+          ],
+          "beliefs": {
+            "exit:north": 0.979,
+            "seen": 0.977,
+            "room:shed": 0.977,
+            "closed:north": 0.023,
+            "exit:east": 0.023,
+            "exit:south": 0.023,
+            "exit:west": 0.023,
+            "entity:green apple": 0.023,
+            "entity:white onion": 0.023,
+            "entity:banana": 0.023
+          }
+        },
+        {
+          "xy": [
+            -1,
+            -1
+          ],
+          "beliefs": {
+            "exit:east": 0.98,
+            "seen": 0.98,
+            "room:backyard": 0.98,
+            "exit:north": 0.98,
+            "closed:east": 0.02,
+            "exit:south": 0.98,
+            "closed:south": 0.034,
+            "exit:west": 0.02,
+            "entity:banana": 0.02,
+            "entity:green apple": 0.023,
+            "entity:white onion": 0.023
+          }
+        },
+        {
+          "xy": [
+            -1,
+            0
+          ],
+          "beliefs": {
+            "exit:south": 0.98,
+            "seen": 0.979,
+            "room:garden": 0.979,
+            "exit:north": 0.021,
+            "exit:east": 0.021,
+            "exit:west": 0.021,
+            "entity:green apple": 0.021,
+            "entity:banana": 0.021,
+            "entity:white onion": 0.024
+          }
+        },
+        {
+          "xy": [
+            0,
+            -3
+          ],
+          "beliefs": {
+            "exit:north": 0.979,
+            "seen": 0.968,
+            "room:bedroom": 0.968,
+            "exit:east": 0.032,
+            "exit:south": 0.032,
+            "exit:west": 0.032,
+            "entity:banana": 0.032
+          }
+        },
+        {
+          "xy": [
+            0,
+            -2
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.98,
+            "room:livingroom": 0.98,
+            "exit:east": 0.98,
+            "closed:east": 0.021,
+            "exit:south": 0.98,
+            "exit:west": 0.02,
+            "entity:banana": 0.02
+          }
+        },
+        {
+          "xy": [
+            0,
+            -1
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.98,
+            "room:kitchen": 0.98,
+            "closed:north": 0.02,
+            "exit:east": 0.98,
+            "exit:south": 0.98,
+            "exit:west": 0.98,
+            "closed:west": 0.034,
+            "entity:banana": 0.02,
+            "entity:knife": 0.968
+          }
+        },
+        {
+          "xy": [
+            0,
+            0
+          ],
+          "beliefs": {
+            "seen": 0.977,
+            "room:pantry": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.023,
+            "exit:south": 0.979,
+            "closed:south": 0.033,
+            "exit:west": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            -3
+          ],
+          "beliefs": {
+            "exit:north": 0.98,
+            "seen": 0.979,
+            "room:street": 0.979,
+            "exit:east": 0.98,
+            "closed:east": 0.024,
+            "exit:south": 0.021,
+            "exit:west": 0.021,
+            "entity:banana": 0.021
+          }
+        },
+        {
+          "xy": [
+            1,
+            -2
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.977,
+            "room:driveway": 0.977,
+            "exit:north": 0.023,
+            "exit:east": 0.023,
+            "exit:south": 0.98,
+            "closed:west": 0.023,
+            "entity:banana": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            -1
+          ],
+          "beliefs": {
+            "exit:west": 0.98,
+            "seen": 0.977,
+            "room:corridor": 0.977,
+            "exit:north": 0.98,
+            "exit:east": 0.023,
+            "exit:south": 0.023,
+            "entity:banana": 0.023
+          }
+        },
+        {
+          "xy": [
+            1,
+            0
+          ],
+          "beliefs": {
+            "exit:south": 0.979,
+            "seen": 0.968,
+            "room:bathroom": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "exit:west": 0.032,
+            "entity:banana": 0.032
+          }
+        },
+        {
+          "xy": [
+            2,
+            -3
+          ],
+          "beliefs": {
+            "exit:west": 0.979,
+            "seen": 0.968,
+            "room:supermarket": 0.968,
+            "exit:north": 0.032,
+            "exit:east": 0.032,
+            "exit:south": 0.032,
+            "closed:west": 0.032,
+            "entity:banana": 0.032
+          }
+        }
+      ]
+    }
+  ]
+}
