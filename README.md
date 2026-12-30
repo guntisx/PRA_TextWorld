@@ -2,6 +2,7 @@
 
 ## Research question
 Can a persistent, coordinate-queryable field fitted to partial observations be a useful substrate for situated intelligence? This is a deliberately modest NeRF-inspired first implementation of the Persistent Reality Architecture (PRA) concept. It is not a full NeRF, a continuous 4D physical simulator, or an end-to-end trained reinforcement-learning system.
+  ![From TextWorld to a persistent reality field](./TextWorldPRA.svg)
 
 ## Run the experiment
 Requires Python 3.12 (tested on Linux), TextWorld 1.8.0, and a working TextWorld game compiler. On other platforms consult the TextWorld installation instructions. From the extracted directory:
